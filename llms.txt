@@ -1,0 +1,15 @@
+# Ziggurat Defense: The Last Blessing
+
+> Indie city-builder and tower-defense game set in ancient Sumer (Mesopotamian mythology). The player is Gilgamesh, rebuilding the city of Uruk, restoring the temples of Inanna, Enki, Enlil and Utu, and defending the city from demons, gallu, Humbaba and lizard-people raiders. In development; a browser demo is being prepared for itch.io.
+
+## Key facts
+- Genre: city builder + tower defense + dice-driven strategy
+- Setting: Uruk, ancient Sumer; Sumerian and Akkadian myth
+- Core mechanic: "dice of the gods": each restored temple adds its god's face to the dice; every roll grants blessings for the turn
+- Defense: archers, priest towers, stone throwers, city walls
+- Enemies: demons, gallu, Humbaba, lizard-people hordes
+- Status: in development (2026), indie
+- Developer: Vasiliy Shiryaev (Telegram @Saveliythewise, https://www.linkedin.com/in/basileshiryaev/)
+
+## Pages
+- [Home](https://zigguratdefense.com/): trailer, about, screenshots, bestiary, FAQ, support, contacts
