@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ziggurat Defense: The Last Blessing</title>
+<meta name="claude:search" content="Landing page for the indie game Ziggurat Defense: The Last Blessing, a Sumerian-mythology city-builder and tower defense. Lapis blue and gold Mesopotamian poster-style site with hero art, trailer, feature cards, screenshot gallery, carved bestiary reliefs, crypto donation block with QR code and contacts.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--lapis:#13246a;--lapis2:#0a1545;--gold:#e2b450;--gold2:#f6d98a;--terra:#9c3f22;--sand:#efdcb2;--ink:#2a1c0c}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--lapis2);color:var(--sand);font:500 18px/1.55 'Cormorant Garamond',Georgia,serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3,nav,.btn,.lbl{font-family:Cinzel,Georgia,serif}
+.border{height:44px;background:url(g_border.webp) left center/auto 100% repeat-x}
+.wrap{max-width:1200px;margin:auto;padding:0 24px}
+h2{font-size:clamp(28px,3.2vw,40px);color:var(--gold);text-align:center;letter-spacing:.06em;display:flex;align-items:center;justify-content:center;gap:18px}
+h2::before,h2::after{content:"";height:2px;width:min(120px,12vw);background:linear-gradient(90deg,transparent,var(--gold))}
+h2::after{transform:scaleX(-1)}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:rgba(10,21,69,.94);border-bottom:2px solid var(--gold)}
+nav .wrap{display:flex;align-items:center;gap:30px;height:62px}
+nav .logo{margin-right:auto;text-decoration:none;color:var(--gold);font-weight:900;line-height:1;font-size:18px}
+nav .logo small{display:block;font-size:10px;letter-spacing:.2em;color:var(--gold2)}
+nav a.l{text-decoration:none;font-size:13px;letter-spacing:.14em;opacity:.9}
+nav a.l:hover{color:var(--gold2)}
+@media(max-width:860px){nav a.l{display:none}}
+</style>
+<div class="border"></div>
+<nav><div class="wrap"><a class="logo" href="#top">ZIGGURAT DEFENSE<small>THE LAST BLESSING</small></a><a class="l" href="#about">About</a><a class="l" href="#shots">Screenshots</a><a class="l" href="#bestiary">Bestiary</a><a class="l" href="#support">Support</a><a class="l" href="#contacts">Contacts</a></div></nav>
+
+<style>
+.hero{position:relative;min-height:min(92vh,860px);background:url(g_hero.webp) center 30%/cover;display:flex;align-items:center}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(10,21,69,.55),rgba(10,21,69,0) 60%),linear-gradient(180deg,rgba(10,21,69,0) 60%,var(--lapis2))}
+.hero .wrap{position:relative;z-index:1;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;padding-top:60px;padding-bottom:60px}
+.title{grid-column:1/-1;text-align:center}
+.title h1{font-weight:900;font-size:clamp(46px,7.6vw,104px);line-height:1;color:var(--gold);text-shadow:0 3px 0 #6b4512,0 8px 30px rgba(0,0,0,.7)}
+.title h1 small{display:block;font-size:.4em;font-weight:700;letter-spacing:.12em;color:var(--gold2);margin-top:8px}
+.title p{font-style:italic;font-size:clamp(22px,2.6vw,32px);color:#fff;margin-top:14px;text-shadow:0 2px 10px rgba(0,0,0,.8)}
+.btn{display:inline-flex;align-items:center;gap:14px;padding:18px 46px;border-radius:999px;font-weight:700;letter-spacing:.08em;text-decoration:none;font-size:clamp(18px,2vw,24px);background:linear-gradient(180deg,#c84b2a,#86250f);color:#fff2d2;box-shadow:0 0 0 3px var(--gold),0 0 0 6px rgba(107,69,18,.7),0 14px 30px rgba(0,0,0,.5)}
+.btn:hover{filter:brightness(1.12)}
+.cta{justify-self:center}
+.trailer{background:#000;border:3px solid var(--gold);border-radius:6px;box-shadow:0 12px 40px rgba(0,0,0,.6);overflow:hidden}
+.trailer .lbl{display:block;font-size:12px;letter-spacing:.16em;padding:8px 12px;background:var(--lapis2);color:var(--gold2)}
+.trailer video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+ <div class="title"><h1>ZIGGURAT<br>DEFENSE<small>THE LAST BLESSING</small></h1><p>Restore the gods. Defend Uruk.</p></div>
+ <a class="btn cta" href="#contacts"><svg width="20" height="22" viewBox="0 0 20 22" fill="currentColor" aria-hidden="true"><path d="M0 0l20 11L0 22z"/></svg>PLAY THE DEMO</a>
+ <div class="trailer"><span class="lbl">GAME TRAILER</span><video src="trailer.mp4" poster="act1.webp" controls muted loop playsinline preload="metadata"></video></div>
+</div></header>
+<div class="border"></div>
+
+<style>
+.about{background:var(--sand) linear-gradient(90deg,rgba(156,63,34,.08),transparent 30%,transparent 70%,rgba(156,63,34,.08));color:var(--ink);padding:64px 0;position:relative;overflow:hidden}
+.about .side{position:absolute;bottom:0;height:70%;opacity:.9;pointer-events:none}
+.about .l{left:-70px}.about .r{right:-70px;transform:scaleX(-1)}
+.about .grid{display:grid;grid-template-columns:1.1fr 1fr 1fr 1fr;gap:20px;position:relative;z-index:1;padding:0 110px}
+@media(max-width:1300px){.about .side{display:none}.about .grid{padding:0}}
+.about h2{color:#5a2a12;justify-content:flex-start;font-size:30px}
+.about h2::before,.about h2::after{display:none}
+.intro p{margin-top:14px;font-size:18px}
+.card{background:var(--lapis);color:var(--sand);border:3px solid var(--gold);border-radius:6px;overflow:hidden;box-shadow:0 8px 20px rgba(42,28,12,.3)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-bottom:2px solid var(--gold)}
+.card div{padding:16px 18px 20px;text-align:center}
+.card h3{color:var(--gold);font-size:16px;letter-spacing:.06em;margin-bottom:8px}
+.card p{font-size:16px;line-height:1.4}
+@media(max-width:1000px){.about .grid{grid-template-columns:1fr 1fr;padding:0}.about .side{display:none}}
+@media(max-width:600px){.about .grid{grid-template-columns:1fr}}
+</style>
+<section class="about" id="about">
+ <img class="side l" src="g_lamassu.webp" alt=""><img class="side r" src="g_lamassu.webp" alt="">
+ <div class="wrap grid">
+  <div class="intro"><h2>About the game</h2><p>Ziggurat Defense: The Last Blessing is a Sumerian-mythology city-builder and tower defense. As Gilgamesh, bring Uruk back to glory, restore the temples of Inanna, Enki, Enlil and Utu, and hold the city against the shadows of the ancient world: demons, gallu, Humbaba and lizard-people invaders.</p></div>
+  <div class="card"><img src="map_city.webp" alt="City of Uruk"><div><h3>Build the city</h3><p>Plan and expand Uruk. Gather resources, house your people and turn the city into a sanctuary of the gods.</p></div></div>
+  <div class="card"><img src="act2.webp" alt="Temple of the gods"><div><h3>Roll the dice of the gods</h3><p>Every restored temple adds its face to the dice. Each roll shapes your turn.</p></div></div>
+  <div class="card"><img src="act4.webp" alt="Raid on the walls"><div><h3>Defend against the raids</h3><p>Archers, priests' towers and stone throwers against waves of demons, Humbaba and lizard hordes.</p></div></div>
+ </div>
+</section>
+<div class="border"></div>
+
+<style>
+.shots{padding:64px 0;background:var(--lapis)}
+.car{position:relative;margin-top:36px}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px}
+.track::-webkit-scrollbar{display:none}
+.track img{flex:0 0 calc((100% - 54px)/4);aspect-ratio:16/10;object-fit:cover;border:3px solid var(--gold);border-radius:4px;scroll-snap-align:start;cursor:zoom-in}
+.arr{position:absolute;top:50%;transform:translateY(-50%);background:none;border:0;color:var(--gold);font-size:44px;cursor:pointer;width:44px;height:64px}
+.arr.p{left:-48px}.arr.n{right:-48px}
+@media(max-width:860px){.track img{flex-basis:80%}.arr{display:none}}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;place-items:center;z-index:50;cursor:zoom-out}
+.lb img{max-width:92vw;max-height:90vh;border:3px solid var(--gold)}
+</style>
+<section class="shots" id="shots"><div class="wrap">
+ <h2>Screenshots</h2>
+ <div class="car"><button class="arr p" aria-label="Previous">‹</button>
+  <div class="track" id="track"><img src="map_city.webp" alt="City map"><img src="act1.webp" alt="Act I"><img src="act3.webp" alt="Act III"><img src="img_fest.webp" alt="Festival"><img src="act5.webp" alt="Act V"><img src="act6.webp" alt="Act VI"><img src="act4.webp" alt="Act IV"></div>
+ <button class="arr n" aria-label="Next">›</button></div>
+</div></section>
+<div class="border"></div>
+
+<style>
+.best{padding:64px 0;background:#8a3a1f radial-gradient(ellipse at center,#a5492a,#6e2812)}
+.best h2{color:var(--gold2)}
+.foes{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:36px}
+.foe{text-align:center}
+.foe img{width:100%;aspect-ratio:381/736;object-fit:cover;display:block;border-radius:6px;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.foe span{display:inline-block;margin-top:-22px;position:relative;font-family:Cinzel,serif;font-weight:700;letter-spacing:.06em;color:var(--ink);background:linear-gradient(180deg,#f6e3b2,#dcb76c);border:2px solid #8a6220;border-radius:999px;padding:6px 26px}
+@media(max-width:700px){.foes{grid-template-columns:1fr 1fr}}
+</style>
+<section class="best" id="bestiary"><div class="wrap">
+ <h2>Bestiary: the enemies of Uruk</h2>
+ <div class="foes">
+  <div class="foe"><img src="g_foe1.webp" alt=""><span>Demons</span></div>
+  <div class="foe"><img src="g_foe2.webp" alt=""><span>Gallu</span></div>
+  <div class="foe"><img src="g_foe3.webp" alt=""><span>Humbaba</span></div>
+  <div class="foe"><img src="g_foe4.webp" alt=""><span>Lizard-people</span></div>
+ </div>
+</div></section>
+<div class="border"></div>
+
+<style>
+.sup{padding:64px 0;background:var(--lapis);position:relative;overflow:hidden}
+.sup .grid{display:grid;grid-template-columns:240px 1fr 220px;gap:36px;align-items:center}
+.sup .king{width:100%}
+.sup p.t{text-align:center;margin:14px auto 22px;max-width:640px}
+.net{font-family:Cinzel,serif;font-size:13px;letter-spacing:.06em;color:var(--gold2);margin:16px 0 6px}
+.wal{display:flex;gap:8px;background:var(--sand);border:3px solid var(--gold);border-radius:6px;padding:6px}
+.wal code{flex:1;color:var(--ink);font-size:15px;padding:8px 10px;overflow-wrap:anywhere}
+.wal button{font-family:Cinzel,serif;font-weight:700;background:var(--lapis);color:var(--gold2);border:2px solid var(--gold);border-radius:4px;padding:0 18px;cursor:pointer;min-height:44px}
+.warn{font-size:15px;opacity:.75;margin-top:14px}
+.qr{background:var(--sand);border:3px solid var(--gold);border-radius:8px;padding:12px;text-align:center;color:var(--ink)}
+.qr img{width:100%;display:block;image-rendering:pixelated}
+.qr span{font-family:Cinzel,serif;font-size:12px;font-weight:700;letter-spacing:.06em;display:block;margin-top:6px}
+@media(max-width:900px){.sup .grid{grid-template-columns:1fr}.sup .king{display:none}.qr{max-width:220px;margin:auto}}
+</style>
+<section class="sup" id="support"><div class="wrap grid">
+ <img class="king" src="g_king.webp" alt="">
+ <div>
+  <h2>Support the developer</h2>
+  <p class="t">Ziggurat Defense is an indie project made with passion for ancient Mesopotamia, its myths and history. If you enjoy the game, consider supporting its development.</p>
+  <p class="net">Main · USDT or TRX · Tron network (TRC-20)</p>
+  <div class="wal"><code id="w1">THgdvPxD2wvGVuWDoYwFD76WRbf6twgiZd</code><button data-w="w1">Copy</button></div>
+  <p class="net">Also · USDT or ETH · Ethereum network (ERC-20)</p>
+  <div class="wal"><code id="w2">0xdb5e059863c0863265f83d9ac5e03c0e36204a3a</code><button data-w="w2">Copy</button></div>
+  <p class="warn">Send only via the network shown next to each address, otherwise the donation will be lost.</p>
+ </div>
+ <div class="qr"><img src="g_qr.png" alt="QR code of the TRC-20 wallet"><span>Scan to support · TRC-20</span></div>
+</div></section>
+<div class="border"></div>
+
+<style>
+.con{background:var(--sand);color:var(--ink);padding:64px 0 0;text-align:center}
+.sky{display:block;width:100%;height:clamp(140px,22vw,320px);object-fit:cover;object-position:50% 70%;margin-top:40px;-webkit-mask-image:linear-gradient(180deg,transparent,#000 35%);mask-image:linear-gradient(180deg,transparent,#000 35%)}
+.con h2{color:#5a2a12}
+.dev{width:200px;height:200px;object-fit:cover;object-position:50% 35%;border-radius:50%;border:4px solid var(--gold);margin:30px auto 24px;display:block;box-shadow:0 10px 24px rgba(42,28,12,.3)}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.links a{display:flex;align-items:center;gap:14px;text-align:left;background:var(--lapis);color:var(--sand);border:3px solid var(--gold);border-radius:8px;padding:14px 26px;text-decoration:none;min-width:250px}
+.links a:hover{filter:brightness(1.2)}
+.links b{font-family:Cinzel,serif;color:var(--gold2);display:block;font-size:18px}
+.links small{font-size:15px}
+</style>
+<section class="con" id="contacts"><div class="wrap">
+ <h2>Contacts</h2>
+ <img class="dev" src="dev.webp" alt="The developer">
+ <div class="links">
+  <a href="https://t.me/Saveliythewise" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" fill="#f6d98a" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.2 13l-4.9-1.5c-1-.3-1.1-1 .2-1.5L20.6 2.9c.9-.3 1.6.2 1.3 1.4z"/></svg><span><b>Telegram</b><small>@Saveliythewise</small></span></a>
+  <a href="mailto:vasiliyshiryaev4@gmail.com"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#f6d98a" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7"/></svg><span><b>Email</b><small>vasiliyshiryaev4@gmail.com</small></span></a>
+  <a href="https://www.linkedin.com/in/basileshiryaev/" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" fill="#f6d98a" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg><span><b>LinkedIn</b><small>basileshiryaev</small></span></a>
+ </div>
+</div><img class="sky" src="g_footer.webp" alt=""></section>
+
+<style>
+footer{background:var(--lapis2);padding:22px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
+footer .logo{font-family:Cinzel,serif;font-weight:900;color:var(--gold);line-height:1}
+footer .logo small{display:block;font-size:10px;letter-spacing:.2em;color:var(--gold2)}
+</style>
+<div class="border"></div>
+<footer><div class="wrap"><span class="logo">ZIGGURAT DEFENSE<small>THE LAST BLESSING</small></span><span>A Sumerian-mythology city-builder &amp; tower-defense game</span><span>Indie game · 2026</span></div></footer>
+<div class="lb" id="lb"><img alt=""></div>
+
+<script>
+{
+const t=document.getElementById('track'),lb=document.getElementById('lb');
+const step=d=>t.scrollBy({left:d*t.clientWidth/2,behavior:'smooth'});
+document.querySelector('.arr.p').onclick=()=>step(-1);
+document.querySelector('.arr.n').onclick=()=>step(1);
+t.tabIndex=0;t.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+t.querySelectorAll('img').forEach(i=>i.onclick=()=>{lb.firstElementChild.src=i.src;lb.style.display='grid'});
+lb.onclick=()=>lb.style.display='none';
+document.querySelectorAll('.wal button').forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(document.getElementById(b.dataset.w).textContent).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1500)}).catch(()=>{})});
+}
+</script>
+</body>
+</html>
